@@ -4,7 +4,7 @@
 
   <groupId>com.starlwr</groupId>
   <artifactId>starbot-plugin-processor</artifactId>
-  <version>1.0.0</version>
+  <version>1.0.0.0</version>
   <name>StarbotPluginProcessor</name>
   <description>Starbot Plugin Processor</description>
   <url>https://bot.starlwr.com</url>
