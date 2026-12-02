@@ -65,7 +65,7 @@ public class DependencyProcessMojo extends AbstractMojo {
         }
 
         if (!plugins.isEmpty()) {
-            getLog().info("Processed " + plugins.size() + " plugins: " + plugins);
+            getLog().info("Processed " + plugins.size() + " plugins：" + plugins);
         }
         getLog().info("Processed " + dependencies.size() + " dependencies");
 
